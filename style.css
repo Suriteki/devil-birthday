@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #ff00cc, #3333ff, #ff6600, #00ffcc);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  overflow: hidden;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.main-box {
+  text-align: center;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 0 40px rgba(255,255,255,0.5);
+}
+
+h1 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #fff; }
+  to { text-shadow: 0 0 30px yellow, 0 0 60px pink; }
+}
+
+.image-box {
+  margin: 20px 0;
+}
+
+.center-photo {
+  width: 180px;
+  height: 220px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px white;
+  transition: 0.5s;
+}
+
+.center-photo:hover {
+  transform: scale(1.1);
+}
+
+.timer-box {
+  font-size: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(0,0,0,0.4);
+}
+
+#dailyQuote {
+  margin-top: 20px;
+  font-size: 18px;
+  opacity: 0.9;
+}
